@@ -61,6 +61,7 @@ export function MagneticButton({
   className,
   variant = "default",
   size = "default",
+  shine,
   ...props
 }: ButtonProps & { shine?: boolean }) {
   return (
